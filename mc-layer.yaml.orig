@@ -2,10 +2,10 @@ apiVersion: machineconfiguration.openshift.io/v1
 kind: MachineConfig
 metadata:
   labels:
-    machineconfiguration.openshift.io/role: worker-rt
+    machineconfiguration.openshift.io/role: master
   name: os-layer-kubelet
 spec:
-  osImageURL: quay.io/msivak/test-build:rhcos-layer-1
+  osImageURL: quay.io/ffossemo/test-build:rhcos-layer-2
   config:
     ignition:
       version: 3.1.0

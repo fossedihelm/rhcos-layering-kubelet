@@ -4,7 +4,7 @@
 # Configure the variable below to point to an image registry
 # you have push permissions for and that will be accessible
 # from the cluster
-REGISTRY_IMAGE=quay.io/msivak/test-build:rhcos-layer-2
+REGISTRY_IMAGE=quay.io/ffossemo/test-build:rhcos-layer-2
 
 #
 # Configure the MachineConfig label needed to targed the proper
@@ -22,7 +22,7 @@ MCLABEL="machineconfiguration.openshift.io/role: worker-cnf"
 # 3. find Changes from / Changes / Components / Red Hat Enterprise Linux CoreOS upgraded from (A) to (B)
 # 4. Click (B) which will take you to the RHCOS release details page
 # 5. Copy the RHCOS Base OS url to the FROM below
-FROM="quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:da4c28471c05718a1e90879d5d932a9054a0e2e4248255bb079c58a3c13e58fe"
+FROM="quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:a16a893e44fc1f804a9d730bc0766db574695f2869118a154eac4c391eca270c"
 
 ### Do not change below this line
 
